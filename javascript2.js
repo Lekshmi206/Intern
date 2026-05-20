@@ -51,5 +51,45 @@ console.log("Roll No:", rollNo);
 console.log("Active:", active);
 console.log("Address:", address);
 console.log("Phone:", phone);
+   
 
 
+function add(a,b){
+    return a+b;
+}
+let result = add(10,20);
+console.log(result);
+
+function checkEvenOdd(num) {
+    if (num % 2 === 0) {
+        console.log(num + " is Even");
+    } else {
+        console.log(num + " is Odd");
+    }
+}
+checkEvenOdd(7);
+
+function Largest(a, b, c) {
+    if (a >= b && a >= c) {
+        console.log("Largest number is:", a);
+    } else if (b >= a && b >= c) {
+        console.log("Largest number is:", b);
+    } else {
+        console.log("Largest number is:", c);
+    }
+}
+Largest(15, 25, 10);
+
+console.log("Even numbers from 1 to 50:");
+for (let i = 1; i <= 50; i++) {
+    if (i % 2 === 0) {
+        console.log(i);
+    }
+}
+
+console.log("Reverse counting from 20 to 1:");
+let n = 20;
+while (n >= 1) {
+    console.log(n);
+    n--;
+}
